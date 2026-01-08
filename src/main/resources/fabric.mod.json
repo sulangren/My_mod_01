@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "minecraft_earth_china_mod",
+  "version": "${version}",
+
+  "name": "Earth_ol_china",
+  "description": "地球ol_中国",
+  "authors": [
+    "sulangren!"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+
+  "license": "MIT",
+  "icon": "assets/modid/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.china_haerbin.minecraft_earth_china_mod.MinecraftEarthChinaMod"
+    ]
+  },
+  "mixins": [
+    "minecraft_earth_china_mod.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=0.14.6",
+    "fabric": "*",
+    "minecraft": "~1.18.2",
+    "java": ">=17"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}
